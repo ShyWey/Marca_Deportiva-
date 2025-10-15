@@ -85,3 +85,11 @@
     transform: scale(1.05);
     transition: transform 0.3s ease;
 }
+
+
+.sports {
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.308)), url('/icons/Sports-back.avif');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+}
