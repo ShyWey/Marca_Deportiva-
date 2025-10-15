@@ -31,7 +31,7 @@
 .parent {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    grid-template-rows: repeat(5, 1fr);
+    grid-template-rows: repeat(2, 1fr);
     gap: 0px;
 }
     
@@ -46,4 +46,42 @@
     grid-row: span 2 / span 2;
     grid-column-start: 3;
     width: 100%;
+}
+
+.parent2 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 8px;
+}
+    
+.diva {
+    grid-column: span 3 / span 3;
+    grid-row: span 2 / span 2;
+    color: whitesmoke;
+}
+
+.divb {
+    grid-column-start: 5;
+    grid-row-start: 1;
+}
+
+.divc {
+    grid-column-start: 5;
+    grid-row-start: 2;
+}
+
+.divd {
+    grid-column-start: 4;
+    grid-row-start: 2;
+}
+
+.dive {
+    grid-column-start: 4;
+    grid-row-start: 1;
+}
+
+.imgitem:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
 }
