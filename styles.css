@@ -1,0 +1,49 @@
+
+/* Navbar and Blackbar Styles */
+
+.navbar {
+  padding: 2rem;
+  background-color: #f5f6f7;
+  text-align: center;
+}
+
+.navbar-collapse {
+  align-items: center;
+  justify-content: space-between;  
+}
+
+.blackbar {
+  background-color: black;
+  height: 30px;
+  display: flex;
+  width: 100%;
+}
+
+
+.white-img {
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  
+}
+
+/* Grid Layout Styles */
+.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 0px;
+}
+    
+.div1 {
+    grid-column: span 2 / span 2;
+    grid-row: span 2 / span 2;
+    width: 100%;
+}
+
+.div2 {
+    grid-column: span 3 / span 3;
+    grid-row: span 2 / span 2;
+    grid-column-start: 3;
+    width: 100%;
+}
